@@ -11,3 +11,9 @@ npx vitest run
 ```
 npx vitest run src/__tests__/functions.sepc.ts
 ```
+
+## 13.xx COLUMN Cypress
+ブラウザを操作しての結合テスト。ブラウザの操作をソースコードとして記述して、  
+テストを自動化するツール。  
+これらを**エンドツーエンド(End-to-End)**テストツール、略して、**E2E**という。  
+Vueプロジェクトでは、**Cypress**が採用されている。
